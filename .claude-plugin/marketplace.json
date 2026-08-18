@@ -1,0 +1,23 @@
+{
+  "name": "demo-plugins",
+  "owner": {
+    "name": "cyl-jsl",
+    "url": "https://github.com/cyl-jsl"
+  },
+  "description": "we-share-one-place/demo 的 Claude Code plugin 目錄",
+  "plugins": [
+    {
+      "name": "order-drinks",
+      "description": "多人訂飲料 Agent 工具組：MCP tools（讀需求／查菜單／驗證／送單）、核准 hook、正規化 skill、例外處理 subagent",
+      "version": "1.0.0",
+      "keywords": ["workshop", "demo", "mcp", "ordering-agent"],
+      "category": "workshop",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cyl-jsl/drink-agent-workshop.git",
+        "path": "plugins/order-drinks",
+        "ref": "master"
+      }
+    }
+  ]
+}
